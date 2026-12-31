@@ -1,0 +1,1 @@
+Loads scheduled host targets from a YAML file, inspects remote TLS certificate chains, writes results atomically through a temp file, and prints TSV to stdout.
